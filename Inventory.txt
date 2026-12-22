@@ -1,0 +1,6 @@
+Wireless Mouse,Electronics,45,25.50
+Desk Lamp,Furniture,12,40.00
+USB-C Cable,Electronics,8,12.00
+Ergonomic Chair,Furniture,5,199.99
+Notebook,Stationery,120,3.50
+Mechanical Keyboard,Electronics,15,85.00
