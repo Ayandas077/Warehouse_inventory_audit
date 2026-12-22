@@ -23,19 +23,35 @@ def load_inventory(filename):
     return items
 
 
+
+def get_low_stock_items(items):
+
+    low_stock_items = [
+        product for product in items
+        if product["quantity"] < 20
+    ]
+
+    return low_stock_items
+
+
+
 def calculate_category_totals(items):
-    totals = {}
+
+    category_totals = {}
 
     for product in items:
         category = product["category"]
-        value = product["quantity"] * product["price"]
 
-        if category in totals:
-            totals[category] = totals[category] + value
+        total_value = product["quantity"] * product["price"]
+
+        if category in category_totals:
+            category_totals[category] += total_value
         else:
-            totals[category] = value
+            category_totals[category] = total_value
 
-    return totals
+    return category_totals
+
+
 
 
 def save_report(filename, low_stock_list, category_totals):
@@ -45,7 +61,8 @@ def save_report(filename, low_stock_list, category_totals):
         file.write("LOW STOCK ALERTS (Quantity below 20):\n")
 
         for product in low_stock_list:
-            file.write(
+
+           file.write(
                 f"- {product['name']} ({product['category']}): "
                 f"{product['quantity']} left\n"
             )
@@ -59,17 +76,13 @@ def save_report(filename, low_stock_list, category_totals):
 
 
 
-
 inventory = load_inventory("inventory.txt")
 
-low_stock_items = [
-    product for product in inventory
-    if product["quantity"] < 20
-]
+low_stock_items = get_low_stock_items(inventory)
 
 category_totals = calculate_category_totals(low_stock_items)
 
 save_report("restock_report.txt", low_stock_items, category_totals)
 
-print("Report created successfully!")
-print("Open restock_report.txt to see the result.")
+print("Warehouse Inventory Audit completed successfully!")
+print("Restock report generated: restock_report.txt")
