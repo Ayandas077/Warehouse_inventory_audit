@@ -28,17 +28,7 @@ The main objective of this project is to simplify the inventory auditing process
 - **Data Structures:** Lists and Dictionaries
 - **File Handling:** Text File Handling
 - **Concepts Used:** Functions, Loops, Conditional Statements, Type Conversion and List Comprehension
-- **IDE:** Python IDLE / Visual Studio Code
-
-## 📂 Project Structure
-
-Warehouse_Inventory_Audit/
-│
-├── Warehouse_inventory_audit.py
-├── inventory.txt
-├── restock_report.txt
-└── README.md
-```
+- **IDE:** Python IDLE / Visual Studio Code.
 
 ## ▶️ Run Instructions
 
