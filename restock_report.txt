@@ -1,0 +1,9 @@
+LOW STOCK ALERTS (Quantity below 20):
+- Desk Lamp (Furniture): 12 left
+- USB-C Cable (Electronics): 8 left
+- Ergonomic Chair (Furniture): 5 left
+- Mechanical Keyboard (Electronics): 15 left
+
+LOW STOCK VALUE BY CATEGORY:
+- Furniture: $1479.95
+- Electronics: $1371.00
